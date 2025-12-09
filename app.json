@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Lab5FirebaseApp",
+    "slug": "lab5firebaseapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
